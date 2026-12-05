@@ -1063,9 +1063,9 @@ Response shape with placeholder values — field names follow the API reference.
 | `image_id` | string |  |
 | `education[]` | object[] |  |
 | `education[].school` | object |  |
-| `education[].started_on` | object |  |
-| `education[].degree_name` | object |  |
-| `education[].completed_on` | object |  |
+| `education[].started_on` | null |  |
+| `education[].degree_name` | null |  |
+| `education[].completed_on` | null |  |
 | `education[].education_uuid` | string |  |
 | `facet_ids` | string[] |  |
 | `locations[]` | object[] |  |
