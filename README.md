@@ -19,12 +19,12 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Crunchbase Company Info API](#crunchbase-company-info-api) | `/v2/crunchbase/company/info` | 2 | Convert URLs into detailed Crunchbase profiles for immediate company insights. |
-| [Crunchbase Event API](#crunchbase-event-api) | `/v2/crunchbase/event` | 2 | Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors, and press timelines. |
-| [Crunchbase Funding Round API](#crunchbase-funding-round-api) | `/v2/crunchbase/funding_round` | 2 | Retrieve full details of a specific Crunchbase funding round including investors and press timeline. |
-| [Crunchbase Funding Rounds API](#crunchbase-funding-rounds-api) | `/v2/crunchbase/funding_rounds` | 2 | Monitor funding history and financial milestones of companies with Crunchbase data. |
-| [Crunchbase People Info API](#crunchbase-people-info-api) | `/v2/crunchbase/people/info` | 2 | Retrieve detailed Crunchbase profiles for individuals including career history, investments, and board positions. |
-| [Crunchbase Search API](#crunchbase-search-api) | `/v2/crunchbase/search` | 2 | Search Crunchbase for companies and people by keyword and retrieve their profiles and Crunchbase identifiers. |
+| [Crunchbase Company Info API](#crunchbase-company-info-api) | `/v2/crunchbase/company/info` | 200 | Convert URLs into detailed Crunchbase profiles for immediate company insights. |
+| [Crunchbase Event API](#crunchbase-event-api) | `/v2/crunchbase/event` | 200 | Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors, and press timelines. |
+| [Crunchbase Funding Round API](#crunchbase-funding-round-api) | `/v2/crunchbase/funding_round` | 200 | Retrieve full details of a specific Crunchbase funding round including investors and press timeline. |
+| [Crunchbase Funding Rounds API](#crunchbase-funding-rounds-api) | `/v2/crunchbase/funding_rounds` | 200 | Monitor funding history and financial milestones of companies with Crunchbase data. |
+| [Crunchbase People Info API](#crunchbase-people-info-api) | `/v2/crunchbase/people/info` | 200 | Retrieve detailed Crunchbase profiles for individuals including career history, investments, and board positions. |
+| [Crunchbase Search API](#crunchbase-search-api) | `/v2/crunchbase/search` | 200 | Search Crunchbase for companies and people by keyword and retrieve their profiles and Crunchbase identifiers. |
 
 ## Table of contents
 
@@ -61,7 +61,7 @@ pip install requests        # Python
 
 Convert URLs into detailed Crunchbase profiles for immediate company insights.
 
-`GET | POST https://api.piloterr.com/v2/crunchbase/company/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/crunchbase/company/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -301,7 +301,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors, and press timelines.
 
-`GET | POST https://api.piloterr.com/v2/crunchbase/event` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/crunchbase/event` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -533,7 +533,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve full details of a specific Crunchbase funding round including investors and press timeline.
 
-`GET | POST https://api.piloterr.com/v2/crunchbase/funding_round` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/crunchbase/funding_round` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -710,7 +710,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Monitor funding history and financial milestones of companies with Crunchbase data.
 
-`GET | POST https://api.piloterr.com/v2/crunchbase/funding_rounds` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/crunchbase/funding_rounds` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -863,7 +863,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve detailed Crunchbase profiles for individuals including career history, investments, and board positions.
 
-`GET | POST https://api.piloterr.com/v2/crunchbase/people/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/crunchbase/people/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1085,7 +1085,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Search Crunchbase for companies and people by keyword and retrieve their profiles and Crunchbase identifiers.
 
-`GET | POST https://api.piloterr.com/v2/crunchbase/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/crunchbase/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -1239,7 +1239,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/crunchbase/company/info` **2**, `/v2/crunchbase/event` **2**, `/v2/crunchbase/funding_round` **2**, `/v2/crunchbase/funding_rounds` **2**, `/v2/crunchbase/people/info` **2**, `/v2/crunchbase/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/crunchbase/company/info` **200**, `/v2/crunchbase/event` **200**, `/v2/crunchbase/funding_round` **200**, `/v2/crunchbase/funding_rounds` **200**, `/v2/crunchbase/people/info` **200**, `/v2/crunchbase/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Crunchbase API return?
 
