@@ -14,7 +14,7 @@ public class PeopleInfoExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("alex-martin");
+        String query = "query=" + enc("elon-musk");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/crunchbase/people/info?" + query))

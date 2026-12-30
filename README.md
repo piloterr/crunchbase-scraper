@@ -1,30 +1,30 @@
 <p align="center">
-  <a href="https://www.piloterr.com"><img src="images/banner.png" alt="Crunchbase Scraper API by Piloterr – scrape Crunchbase data as JSON" width="100%"></a>
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=crunchbase-scraper"><img src="images/banner.png" alt="Crunchbase Scraper API by Piloterr – scrape Crunchbase data as JSON" width="100%"></a>
 </p>
 
 # Crunchbase Scraper API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=crunchbase-scraper) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Piloterr Crunchbase Scraper API** lets you extract public data from Crunchbase as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Crunchbase Company Info API** — Convert URLs into detailed Crunchbase profiles for immediate company insights.
-- **Crunchbase Event API** — Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors, and press timelines.
-- **Crunchbase Funding Round API** — Retrieve full details of a specific Crunchbase funding round including investors and press timeline.
-- **Crunchbase Funding Rounds API** — Monitor funding history and financial milestones of companies with Crunchbase data.
-- **Crunchbase People Info API** — Retrieve detailed Crunchbase profiles for individuals including career history, investments, and board positions.
-- **Crunchbase Search API** — Search Crunchbase for companies and people by keyword and retrieve their profiles and Crunchbase identifiers.
+- **Crunchbase Company Info API** — Get a Crunchbase company profile from its permalink, URL or website domain: website, headcount, categories, location and funding figures.
+- **Crunchbase Event API** — Read one Crunchbase event from its permalink or URL: dates, description, categories, speakers, sponsors and press timeline as JSON.
+- **Crunchbase Funding Round API** — Read one Crunchbase funding round from its permalink or URL: title, short description, investors, funded organization and press timeline.
+- **Crunchbase Funding Rounds API** — List Crunchbase funding rounds filtered by announcement date, investment type, investor or funded organization, with the total count.
+- **Crunchbase People Info API** — Get a person on Crunchbase from a permalink or profile URL: headline, career, education, board seats, investments and social links.
+- **Crunchbase Search API** — Search Crunchbase organizations and people by name and get their permalinks, identifiers, logos and short descriptions or job titles.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Crunchbase Company Info API](#crunchbase-company-info-api) | `/v2/crunchbase/company/info` | 200 | Convert URLs into detailed Crunchbase profiles for immediate company insights. |
-| [Crunchbase Event API](#crunchbase-event-api) | `/v2/crunchbase/event` | 200 | Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors, and press timelines. |
-| [Crunchbase Funding Round API](#crunchbase-funding-round-api) | `/v2/crunchbase/funding_round` | 200 | Retrieve full details of a specific Crunchbase funding round including investors and press timeline. |
-| [Crunchbase Funding Rounds API](#crunchbase-funding-rounds-api) | `/v2/crunchbase/funding_rounds` | 200 | Monitor funding history and financial milestones of companies with Crunchbase data. |
-| [Crunchbase People Info API](#crunchbase-people-info-api) | `/v2/crunchbase/people/info` | 200 | Retrieve detailed Crunchbase profiles for individuals including career history, investments, and board positions. |
-| [Crunchbase Search API](#crunchbase-search-api) | `/v2/crunchbase/search` | 200 | Search Crunchbase for companies and people by keyword and retrieve their profiles and Crunchbase identifiers. |
+| [Crunchbase Company Info API](#crunchbase-company-info-api) | `/v2/crunchbase/company/info` | 200 | Get a Crunchbase company profile from its permalink, URL or website domain |
+| [Crunchbase Event API](#crunchbase-event-api) | `/v2/crunchbase/event` | 200 | Read one Crunchbase event from its permalink or URL |
+| [Crunchbase Funding Round API](#crunchbase-funding-round-api) | `/v2/crunchbase/funding_round` | 200 | Read one Crunchbase funding round from its permalink or URL |
+| [Crunchbase Funding Rounds API](#crunchbase-funding-rounds-api) | `/v2/crunchbase/funding_rounds` | 200 | List Crunchbase funding rounds filtered by announcement date, investment type, investor or funded organization, with the total count. |
+| [Crunchbase People Info API](#crunchbase-people-info-api) | `/v2/crunchbase/people/info` | 200 | Get a person on Crunchbase from a permalink or profile URL |
+| [Crunchbase Search API](#crunchbase-search-api) | `/v2/crunchbase/search` | 200 | Search Crunchbase organizations and people by name and get their permalinks, identifiers, logos and short descriptions or job titles. |
 
 ## Table of contents
 
@@ -45,7 +45,7 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 ## How it works
 
-1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com).
+1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=crunchbase-scraper).
 2. **Send a `GET` (or `POST`) request** to `https://api.piloterr.com/v2/...` with the header `x-api-key: YOUR_API_KEY`.
 3. **Receive structured JSON** — Piloterr handles rendering, proxies, retries and parsing.
 
@@ -59,7 +59,7 @@ pip install requests        # Python
 
 ## Crunchbase Company Info API
 
-Convert URLs into detailed Crunchbase profiles for immediate company insights.
+Get a Crunchbase company profile from its permalink, URL or website domain: website, headcount, categories, location and funding figures.
 
 `GET | POST https://api.piloterr.com/v2/crunchbase/company/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -67,8 +67,8 @@ Convert URLs into detailed Crunchbase profiles for immediate company insights.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | — | Search for a company by its name, permalink, or full Crunchbase URL. |
-| `domain` | string | — | Perform a reverse lookup by domain name to find the associated Crunchbase company profile. |
+| `query` | string | — | Crunchbase permalink of the company, or its full organization URL. Use either query or domain. |
+| `domain` | string | — | Website domain of the company, for a reverse lookup of its Crunchbase profile. Use either query or domain. |
 
 ### Python example
 
@@ -150,6 +150,7 @@ type CrunchbaseCompanyInfo = {
     num_lead_investors?: number;
     num_lead_investments?: number;
   };
+  contact_email?: string;
 };
 
 const params = new URLSearchParams({
@@ -271,35 +272,35 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `logo` | string |  |
-| `name` | string |  |
-| `tags` | string[] |  |
-| `uuid` | string |  |
-| `aliases` | string[] |  |
-| `founded` | string |  |
-| `website` | string |  |
-| `headline` | string |  |
-| `location[]` | object[] |  |
+| `logo` | string | URL of the small logo image. |
+| `name` | string | Company name. |
+| `tags` | string[] | Crunchbase hub tags, such as unicorn. |
+| `uuid` | string | Crunchbase identifier of the organization. |
+| `aliases` | string[] | Other names of the company. |
+| `founded` | string | Founding date. |
+| `website` | string | Website of the company. |
+| `headline` | string | Short presentation of the company. |
+| `location[]` | object[] | City, region, country and continent with uuid, permalink, name and type. |
 | `location[].name` | string |  |
 | `location[].type` | string |  |
 | `location[].uuid` | string |  |
 | `location[].permalink` | string |  |
-| `permalink` | string |  |
-| `categories[]` | object[] |  |
+| `permalink` | string | Slug of the Crunchbase organization URL. |
+| `categories[]` | object[] | Categories with uuid, permalink and name. |
 | `categories[].name` | string |  |
 | `categories[].uuid` | string |  |
 | `categories[].permalink` | string |  |
-| `description` | string |  |
-| `company_type` | string |  |
-| `phone_number` | string |  |
-| `employee_count` | string |  |
-| `semrush_summary` | object |  |
+| `description` | string | Longer description of the company. |
+| `company_type` | string | Company type, such as for profit. |
+| `phone_number` | string | Company phone number. |
+| `employee_count` | string | Headcount range, such as 251-500. |
+| `semrush_summary` | object | Traffic figures as shown in the example. Current responses give semrush_overview and semrush_visits_latest_month. |
 | `semrush_summary.semrush_global_rank` | integer |  |
 | `semrush_summary.semrush_visits_latest_month` | integer |  |
 
 ## Crunchbase Event API
 
-Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors, and press timelines.
+Read one Crunchbase event from its permalink or URL: dates, description, categories, speakers, sponsors and press timeline as JSON.
 
 `GET | POST https://api.piloterr.com/v2/crunchbase/event` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -307,7 +308,7 @@ Retrieve detailed Crunchbase event profiles with speakers, sponsors, exhibitors,
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Retrieve event data using its Crunchbase permalink or full URL. |
+| `query` | string | ✅ | Permalink of the event, the last part of its Crunchbase URL, or the full URL. |
 
 ### Python example
 
@@ -386,6 +387,13 @@ type CrunchbaseEvent = {
   num_contestants?: number;
   registration_url?: string;
   short_description?: string;
+  permalink?: string;
+  image_id?: string;
+  entity_def_id?: string;
+  layout_id?: string;
+  facet_ids?: string[];
+  exhibitors?: Record<string, unknown>[];
+  [key: string]: unknown;
 };
 
 const params = new URLSearchParams({
@@ -503,35 +511,35 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `logo` | string |  |
-| `name` | string |  |
-| `uuid` | string |  |
-| `title` | string |  |
-| `ends_on` | string |  |
-| `speakers[]` | object[] |  |
+| `logo` | string | URL of the small logo, or null. |
+| `name` | string | Name of the event. |
+| `uuid` | string | Crunchbase identifier of the event. |
+| `title` | string | Title of the event page. |
+| `ends_on` | string | End date of the event, ISO 8601 (YYYY-MM-DD). |
+| `speakers[]` | object[] | First speakers of the page, with job title and organization. |
 | `speakers[].logo` | string |  |
 | `speakers[].name` | string |  |
 | `speakers[].uuid` | string |  |
 | `speakers[].job_title` | string |  |
 | `speakers[].permalink` | string |  |
 | `speakers[].organization` | object |  |
-| `sponsors[]` | object[] |  |
+| `sponsors[]` | object[] | First sponsors of the page. |
 | `sponsors[].logo` | string |  |
 | `sponsors[].name` | string |  |
 | `sponsors[].uuid` | string |  |
 | `sponsors[].permalink` | string |  |
 | `sponsors[].short_description` | string |  |
-| `timeline` | object |  |
+| `timeline` | object | Press references: count and events. |
 | `timeline.count` | integer |  |
 | `timeline.events[]` | object[] |  |
-| `is_locked` | boolean |  |
-| `starts_on` | string |  |
-| `categories[]` | object[] |  |
+| `is_locked` | boolean | Locked flag reported by Crunchbase. |
+| `starts_on` | string | Start date of the event, ISO 8601 (YYYY-MM-DD). |
+| `categories[]` | object[] | Categories: uuid, name, permalink and image_id. |
 | `categories[].name` | string |  |
 
 ## Crunchbase Funding Round API
 
-Retrieve full details of a specific Crunchbase funding round including investors and press timeline.
+Read one Crunchbase funding round from its permalink or URL: title, short description, investors, funded organization and press timeline.
 
 `GET | POST https://api.piloterr.com/v2/crunchbase/funding_round` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -539,7 +547,7 @@ Retrieve full details of a specific Crunchbase funding round including investors
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | The permalink of the specific funding round to retrieve. This is the unique identifier found in the Crunchbase funding round URL. |
+| `query` | string | ✅ | Permalink of the funding round, the last part of its Crunchbase URL, or the full URL. |
 
 ### Python example
 
@@ -601,6 +609,12 @@ type CrunchbaseFundingRound = {
       entity_def_id?: string;
     };
   };
+  logo?: string;
+  title?: string;
+  short_description?: string;
+  is_locked?: boolean;
+  layout_id?: string;
+  facet_ids?: string[];
 };
 
 const params = new URLSearchParams({
@@ -640,7 +654,6 @@ Example response from the API reference, abridged — real values depend on the 
     "timeline": {
       "count": 44,
       "entities": [
-        {},
         {}
       ]
     },
@@ -690,25 +703,31 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `uuid` | string |  |
-| `cards` | object |  |
+| `uuid` | string | Crunchbase identifier of the round. |
+| `cards` | object | Blocks of the page: overview, investors and press timeline. |
 | `cards.timeline` | object |  |
 | `cards.investors_list[]` | object[] |  |
 | `cards.investors_headline` | object |  |
 | `cards.lead_investors_image_list` | any[] |  |
-| `value` | string |  |
-| `image_id` | string |  |
-| `permalink` | string |  |
-| `entity_def_id` | string |  |
-| `num_investors` | integer |  |
-| `overview_fields_v2` | object |  |
+| `value` | string | Label of the round. |
+| `image_id` | string | Identifier of the image. |
+| `permalink` | string | Slug of the round URL. |
+| `entity_def_id` | string | Kind of Crunchbase entity. |
+| `num_investors` | integer | Investor count. |
+| `overview_fields_v2` | object | Investment type, funded organization and other overview fields. |
 | `overview_fields_v2.investment_type` | string |  |
 | `overview_fields_v2.preview_properties` | object |  |
 | `overview_fields_v2.funded_organization_identifier` | object |  |
+| `logo` | string | URL of the small logo, or null. |
+| `title` | string | Title of the round. |
+| `short_description` | string | Short description of the round. |
+| `is_locked` | boolean | Locked flag reported by Crunchbase. |
+| `layout_id` | string | Page layout identifier reported by Crunchbase. |
+| `facet_ids` | string[] | Profile facets reported by Crunchbase. |
 
 ## Crunchbase Funding Rounds API
 
-Monitor funding history and financial milestones of companies with Crunchbase data.
+List Crunchbase funding rounds filtered by announcement date, investment type, investor or funded organization, with the total count.
 
 `GET | POST https://api.piloterr.com/v2/crunchbase/funding_rounds` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -716,10 +735,10 @@ Monitor funding history and financial milestones of companies with Crunchbase da
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `days_since_announcement` | number | — | Filter funding rounds announced within the last N days. |
-| `investment_type` | string | — | Filter by funding round type. Accepted values: |
-| `investor_identifiers` | string | — | Filter rounds by a specific investor using their Crunchbase UUID. |
-| `funded_organization_identifier` | string | — | Filter rounds by a specific funded organization using their Crunchbase UUID. |
+| `days_since_announcement` | number | — | Keep rounds announced within the last N days, from 1 to 360. At most 15 rounds are returned. |
+| `investment_type` | string | — | Funding round type. Accepted values: pre_seed, seed, series_a, series_b, series_c, series_d, series_e, series_f, series_g, series_h, series_i, series_j, series_unknown, angel, private_equity, debt_financing, convertible_… |
+| `investor_identifiers` | string | — | Crunchbase UUID of an investor. |
+| `funded_organization_identifier` | string | — | Crunchbase UUID of the funded company, as returned by Crunchbase Search. |
 
 ### Python example
 
@@ -851,8 +870,8 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `total` | integer |  |
-| `results[]` | object[] |  |
+| `total` | integer | Number of rounds matching the filters. |
+| `results[]` | object[] | Up to 15 rounds: uuid, identifier, investment_type, funded_organization_identifier, announced_on and money_raised. |
 | `results[].uuid` | string |  |
 | `results[].identifier` | object |  |
 | `results[].investment_type` | string |  |
@@ -861,7 +880,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Crunchbase People Info API
 
-Retrieve detailed Crunchbase profiles for individuals including career history, investments, and board positions.
+Get a person on Crunchbase from a permalink or profile URL: headline, career, education, board seats, investments and social links.
 
 `GET | POST https://api.piloterr.com/v2/crunchbase/people/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -869,7 +888,7 @@ Retrieve detailed Crunchbase profiles for individuals including career history, 
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | Search for a person by their name, Crunchbase permalink, or full Crunchbase profile URL. |
+| `query` | string | ✅ | Crunchbase permalink of the person, or the full profile URL. A full name with spaces is not accepted. |
 
 ### Python example
 
@@ -882,7 +901,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/crunchbase/people/info",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "query": "alex-martin",
+        "query": "elon-musk",
     },
     timeout=120,
 )
@@ -902,6 +921,17 @@ type CrunchbasePeopleInfo = {
   title?: string;
   gender?: string;
   image_id?: string;
+  timeline?: {
+    count?: number;
+    events?: {
+      url?: string;
+      date?: string;
+      type?: string;
+      uuid?: string;
+      title?: string;
+      publisher?: string;
+    }[];
+  };
   education?: {
     school?: {
       logo?: string;
@@ -915,6 +945,8 @@ type CrunchbasePeopleInfo = {
     education_uuid?: string;
   }[];
   facet_ids?: string[];
+  is_locked?: boolean;
+  layout_id?: string;
   locations?: {
     name?: string;
     type?: string;
@@ -922,7 +954,19 @@ type CrunchbasePeopleInfo = {
     permalink?: string;
   }[];
   permalink?: string;
-  investments?: unknown[];
+  investments?: {
+    announced_on?: unknown;
+    investment_uuid?: string;
+    funded_organization?: {
+      logo?: string;
+      name?: string;
+      uuid?: string;
+      permalink?: string;
+    };
+    funding_round_money_raised?: unknown;
+    funding_round_investment_type?: unknown;
+  }[];
+  entity_def_id?: string;
   past_positions?: {
     title?: string;
     ended_on?: {
@@ -935,10 +979,16 @@ type CrunchbasePeopleInfo = {
       precision?: string;
     };
     organization?: {
+      logo?: string;
       name?: string;
       uuid?: string;
       permalink?: string;
     };
+  }[];
+  location_groups?: {
+    name?: string;
+    uuid?: string;
+    permalink?: string;
   }[];
   social_networks?: {
     url?: string;
@@ -956,12 +1006,26 @@ type CrunchbasePeopleInfo = {
     };
   }[];
   short_description?: string;
+  current_board_positions?: {
+    title?: string;
+    role_uuid?: string;
+    started_on?: {
+      value?: string;
+      precision?: string;
+    };
+    organization?: {
+      logo?: string;
+      name?: string;
+      uuid?: string;
+      permalink?: string;
+    };
+  }[];
   rank_principal_investor?: number;
   num_founded_organizations?: number;
 };
 
 const params = new URLSearchParams({
-  "query": "alex-martin",
+  "query": "elon-musk",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/crunchbase/people/info?${params}`, {
@@ -982,7 +1046,7 @@ POST https://api.piloterr.com/v2/crunchbase/people/info
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"query": "alex-martin"}
+{"query": "elon-musk"}
 ```
 </details>
 
@@ -998,6 +1062,12 @@ Response shape with placeholder values — field names follow the API reference.
   "title": "example",
   "gender": "example",
   "image_id": "example",
+  "timeline": {
+    "count": 0,
+    "events": [
+      {}
+    ]
+  },
   "education": [
     {
       "school": {},
@@ -1010,6 +1080,8 @@ Response shape with placeholder values — field names follow the API reference.
   "facet_ids": [
     "example"
   ],
+  "is_locked": false,
+  "layout_id": "example",
   "locations": [
     {
       "name": "example",
@@ -1020,8 +1092,15 @@ Response shape with placeholder values — field names follow the API reference.
   ],
   "permalink": "example",
   "investments": [
-    "example"
+    {
+      "announced_on": "example",
+      "investment_uuid": "example",
+      "funded_organization": {},
+      "funding_round_money_raised": "example",
+      "funding_round_investment_type": "example"
+    }
   ],
+  "entity_def_id": "example",
   "past_positions": [
     {
       "title": "example",
@@ -1029,6 +1108,13 @@ Response shape with placeholder values — field names follow the API reference.
       "job_uuid": "example",
       "started_on": {},
       "organization": {}
+    }
+  ],
+  "location_groups": [
+    {
+      "name": "example",
+      "uuid": "example",
+      "permalink": "example"
     }
   ],
   "social_networks": [
@@ -1044,10 +1130,7 @@ Response shape with placeholder values — field names follow the API reference.
       "job_uuid": "example",
       "organization": {}
     }
-  ],
-  "short_description": "example",
-  "rank_principal_investor": 0,
-  "num_founded_organizations": 0
+  ]
 }
 ```
 
@@ -1055,35 +1138,35 @@ Response shape with placeholder values — field names follow the API reference.
 
 | Field | Type | Description |
 |---|---|---|
-| `logo` | string |  |
-| `name` | string |  |
-| `uuid` | string |  |
-| `title` | string |  |
-| `gender` | string |  |
-| `image_id` | string |  |
-| `education[]` | object[] |  |
+| `logo` | string | URL of the small profile image, or null. |
+| `name` | string | Name of the person. |
+| `uuid` | string | Crunchbase identifier of the person. |
+| `title` | string | Headline of the profile. |
+| `gender` | string | Gender shown on the profile, or null. |
+| `image_id` | string | Identifier of the profile image. |
+| `timeline` | object | Press references and funding rounds: count and events. |
+| `timeline.count` | integer |  |
+| `timeline.events[]` | object[] |  |
+| `education[]` | object[] | Studies: education_uuid, degree_name, started_on, completed_on and school. |
 | `education[].school` | object |  |
 | `education[].started_on` | null |  |
 | `education[].degree_name` | null |  |
 | `education[].completed_on` | null |  |
 | `education[].education_uuid` | string |  |
-| `facet_ids` | string[] |  |
-| `locations[]` | object[] |  |
+| `facet_ids` | string[] | Profile facets reported by Crunchbase. |
+| `is_locked` | boolean | Locked flag reported by Crunchbase. |
+| `layout_id` | string | Page layout identifier reported by Crunchbase. |
+| `locations[]` | object[] | Places of the person: uuid, name, permalink and type. |
 | `locations[].name` | string |  |
 | `locations[].type` | string |  |
 | `locations[].uuid` | string |  |
 | `locations[].permalink` | string |  |
-| `permalink` | string |  |
-| `investments` | any[] |  |
-| `past_positions[]` | object[] |  |
-| `past_positions[].title` | string |  |
-| `past_positions[].ended_on` | object |  |
-| `past_positions[].job_uuid` | string |  |
-| `past_positions[].started_on` | object |  |
+| `permalink` | string | Slug of the profile URL. |
+| `investments[]` | object[] | First investments of the page: investment_uuid, announced_on, funding_round_money_raised, funding_round_investment_type and funded_organization. |
 
 ## Crunchbase Search API
 
-Search Crunchbase for companies and people by keyword and retrieve their profiles and Crunchbase identifiers.
+Search Crunchbase organizations and people by name and get their permalinks, identifiers, logos and short descriptions or job titles.
 
 `GET | POST https://api.piloterr.com/v2/crunchbase/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -1091,7 +1174,7 @@ Search Crunchbase for companies and people by keyword and retrieve their profile
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | The search keyword or phrase to query across Crunchbase. Searches both organizations and people. |
+| `query` | string | ✅ | Word matched against the names and permalinks of Crunchbase organizations and people. |
 
 ### Python example
 
@@ -1172,13 +1255,13 @@ Example response from the API reference, abridged — real values depend on the 
       "description": "OpenAI is an AI research and deployment company that develops advanced AI models, including ChatGPT."
     },
     {
-      "logo": "https://images.crunchbase.com/image/upload/c_pad,h_45,w_45,f_auto,b_white,q_auto:eco,dpr_1/zrafm9hariyl22gfnzkq",
-      "name": "OpenAi",
+      "logo": "https://images.crunchbase.com/image/upload/c_pad,h_45,w_45,f_auto,b_white,q_auto:eco,dpr_1/bt82qrftpaedzlqqthgi",
+      "name": "OpenAirlines",
       "type": "organization",
-      "uuid": "30658435-66e6-4d4a-bcce-5ac474713ef1",
-      "image_id": "zrafm9hariyl22gfnzkq",
-      "permalink": "openai-3ef1",
-      "description": "OpenAi provides solutions for artificial intelligence and social media management."
+      "uuid": "d24dda07-4d9a-43b3-9727-75efca750551",
+      "image_id": "bt82qrftpaedzlqqthgi",
+      "permalink": "openairlines",
+      "description": "OpenAirlines is a needs of airlines to optimize their flight operations and reduce their costs."
     }
   ]
 }
@@ -1188,7 +1271,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `results[]` | object[] |  |
+| `results[]` | object[] | Matching organizations and people: type, uuid, permalink, name, image_id, logo, then description for organizations or job_title and organization for people. |
 | `results[].logo` | string |  |
 | `results[].name` | string |  |
 | `results[].type` | string |  |
@@ -1224,7 +1307,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **No infrastructure** — no proxies, headless browsers or CAPTCHA solving to run yourself.
 - **Structured JSON** — stable, documented fields instead of brittle HTML selectors.
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
-- **One API key, hundreds of sources** — Crunchbase plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
+- **One API key, hundreds of sources** — Crunchbase plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=crunchbase-scraper).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
 - **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
@@ -1240,7 +1323,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/crunchbase/company/info` **200**, `/v2/crunchbase/event` **200**, `/v2/crunchbase/funding_round` **200**, `/v2/crunchbase/funding_rounds` **200**, `/v2/crunchbase/people/info` **200**, `/v2/crunchbase/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/crunchbase/company/info` **200**, `/v2/crunchbase/event` **200**, `/v2/crunchbase/funding_round` **200**, `/v2/crunchbase/funding_rounds` **200**, `/v2/crunchbase/people/info` **200**, `/v2/crunchbase/search` **200**. See the [Piloterr website](https://www.piloterr.com?utm_source=github&utm_medium=referral&utm_campaign=crunchbase-scraper) for plans.
 
 ### What data does the Crunchbase API return?
 
@@ -1283,20 +1366,20 @@ Use Piloterr from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Piloterr Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library).
-- 🔑 [Get your API key](https://app.piloterr.com).
+- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=crunchbase-scraper).
+- 🔑 [Get your API key](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=crunchbase-scraper).
 
 ---
 
 <p align="center">
-  <a href="https://www.piloterr.com">
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=crunchbase-scraper">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Piloterr" height="32">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.piloterr.com">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
+  <sub>Built by <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=crunchbase-scraper">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
 </p>
 
 <sub>Crunchbase is a trademark of its respective owner. This repository is not affiliated with or endorsed by Crunchbase. Examples are released under the MIT license.</sub>

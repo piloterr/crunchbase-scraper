@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "alex-martin")
+	params.Set("query", "elon-musk")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/crunchbase/people/info?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

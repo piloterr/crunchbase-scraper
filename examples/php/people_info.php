@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php people_info.php
 
 $params = http_build_query([
-    'query' => 'alex-martin',
+    'query' => 'elon-musk',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/crunchbase/people/info?' . $params);

@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/crunchbase/people/info" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=alex-martin
+  --data-urlencode query=elon-musk
